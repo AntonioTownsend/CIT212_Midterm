@@ -1,16 +1,31 @@
+<!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Best Eats In Indy</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"> <!-- external styling-->
+    <style> /*internal styling */
+     body {
+        background-color: aquamarine;
+     }
+    </style>
 </head>
 <body>
+    <h1>Best Eats In Indy</h1>
     <!-- tiling sections -->
-     <div class="American"></div>
-     <div class="Chinese"></div>
-     <div class="Greek"></div>
-     <div class="Italian"></div>
+        <div class="wrapper">
+        <div class="pin">
+            <!-- inline styling-->
+            <div class="pin chinese" style="height: 150px; top:150px;">
+            <div class="pin greek" style="height:200px; top:150px;">
+            <div class="pin italian" style="height:200px; top:150px;">
+            </div> <!--end italian -->
+            </div>  <!-- end greek-->
+            </div>  <!-- end chinese-->
+            </div>  <!-- end american-->
+        </div> <!-- end pin-->
+    </div>  <!-- end wrapper-->
 </body>
 </html>

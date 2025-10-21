@@ -1,0 +1,43 @@
+/*style.css
+*/
+
+.h1 {
+    position: relative;
+    font-size: xx-large;
+}
+.pin{
+    position: absolute;
+    width: 200px;
+    height: 150px;
+    border: 2px solid green;
+    border-radius: 10px;
+    background-image: url("american.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.chinese {
+    height: 200px;
+    background-image: url("chinese.jpg");
+    position: absolute;
+
+}
+
+.greek {
+    height: 200px;
+    background-image: url("greek.jpg");
+    position: absolute;
+}
+
+.italian {
+    height: 200px;
+    background-image: url("italian.jpg");
+    position: absolute;
+}
+
+.wrapper {
+    position: absolute;
+    width: 90vw;
+    height: 90vh;
+}
